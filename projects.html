@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Hadj Malick Ndoye - Projects</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Lightbox styles */
+    .lightbox {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+    }
+    .lightbox:target {
+      display: flex;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 10px;
+      right: 20px;
+      font-size: 2rem;
+      color: white;
+      text-decoration: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="navbar" class="sidebar">
+    <a href="home.html">Home</a>
+    <a href="projects.html" class="active">Projects</a>
+    
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div id="main-content">
+    <span id="hamburger-menu" class="hamburger" onclick="toggleNavbar()">&#9776;</span>
+
+    <section id="projects" class="project-container">
+      <h1>Projects</h1>
+
+     
+
+      <div class="project">
+        <h2>Semi-Autonomous Snowplow Robot</h2>
+        <p class="project-details">Capstone Project | University of Ottawa | 2023-2024</p>
+
+        <div class="project-sections-container">
+          <div class="project-section active">
+            <h3>Overview</h3>
+            <p>To alleviate homeowner struggles and reduce injury risks, especially for the elderly, we engineered a user-friendly, semi-autonomous robot designed to detect and shovel snow in cold and harsh conditions, integrating mechanical, software, and hardware engineering.
+            </p>
+            <div class="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <!-- Make the image clickable -->
+                  <a href="#lightbox1">
+                    <img src="images/snowtech.png" alt="Semi-Autonomous Snowplow Robot">
+                  </a>
+                  <!-- Lightbox -->
+                  <div id="lightbox1" class="lightbox">
+                    <a href="#" class="lightbox-close">&times;</a>
+                    <img src="images/snowtech.png" alt="Semi-Autonomous Snowplow Robot">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-section">
+            <h3>Components</h3>
+            <p>Key hardware and software components used in the project.</p>
+            <div class="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="component-grid">
+                    <div class="component">
+                      <a href="#lightbox2">
+                        <img src="images/Jetnano.jpg" alt="Jetson Nano">
+                      </a>
+                      <p>NVIDIA Jetson Nano</p>
+                      <div id="lightbox2" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/Jetnano.jpg" alt="Jetson Nano">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox3">
+                        <img src="images/Pi2.jpg" alt="Camera">
+                      </a>
+                      <p>Raspberry Pi Camera V2</p>
+                      <div id="lightbox3" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/Pi2.jpg" alt="Camera">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox4">
+                        <img src="images/mdriv.jpg" alt="Motor Driver">
+                      </a>
+                      <p>Motor Driver</p>
+                      <div id="lightbox4" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/mdriv.jpg" alt="Motor Driver">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox5">
+                        <img src="images/Dcm.jpg" alt="Motor">
+                      </a>
+                      <p>DC Motor</p>
+                      <div id="lightbox5" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/Dcm.jpg" alt="Motor">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox6">
+                        <img src="images/esp32.jpg" alt="ESP32">
+                      </a>
+                      <p>ESP32 Microcontroller</p>
+                      <div id="lightbox6" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/esp32.jpg" alt="ESP32">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox7">
+                        <img src="images/BLE.png" alt="BLE Module">
+                      </a>
+                      <p>Bluetooth Low Energy (BLE) Module</p>
+                      <div id="lightbox7" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/BLE.png" alt="BLE Module">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox8">
+                        <img src="images/arduino-software.png" alt="Arduino IDE">
+                      </a>
+                      <p>Arduino IDE</p>
+                      <div id="lightbox8" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/arduino-software.png" alt="Arduino IDE">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox9">
+                        <img src="images/python.png" alt="Python">
+                      </a>
+                      <p>Python</p>
+                      <div id="lightbox9" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/python.png" alt="Python">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox10">
+                        <img src="images/OCV.png" alt="Open CV">
+                      </a>
+                      <p>Open CV</p>
+                      <div id="lightbox10" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/OCV.png" alt="Open CV">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox11">
+                        <img src="images/flutter.webp" alt="Flutter">
+                      </a>
+                      <p>Flutter</p>
+                      <div id="lightbox11" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/flutter.webp" alt="Flutter">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox12">
+                        <img src="images/Git.png" alt="Github">
+                      </a>
+                      <p>Github</p>
+                      <div id="lightbox12" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/Git.png" alt="Github">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-section">
+            <h3>Project Illustration</h3>
+            <p>Visual representation of the project's design and functionality.</p>
+            <div class="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="component-grid">
+                    <div class="component">
+                      <a href="#lightbox13">
+                        <img src="images/Blockd.jpg" alt="Diagram Block">
+                      </a>
+                      <p>Diagram Block</p>
+                      <div id="lightbox13" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/Blockd.jpg" alt="Diagram Block">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox18">
+                        <img src="images/wbs.jpg" alt="WBS">
+                      </a>
+                      <p>Work Breakdown Structure</p>
+                      <div id="lightbox18" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/wbs.jpg" alt="WBS">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox19">
+                        <img src="images/ganttch.jpg" alt="Gantt Chart">
+                      </a>
+                      <p>Gantt Chart</p>
+                      <div id="lightbox19" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/ganttch.jpg" alt="Gantt Chart">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox20">
+                        <img src="images/Trello.jpg" alt="Trello">
+                      </a>
+                      <p>Trello Board</p>
+                      <div id="lightbox20" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/Trello.jpg" alt="Trello">
+                      </div>
+                    </div>
+                    <div class="component">
+                      <a href="#lightbox21">
+                        <img src="images/UI.jpg" alt="User Interface">
+                      </a>
+                      <p>User Interface</p>
+                      <div id="lightbox21" class="lightbox">
+                        <a href="#" class="lightbox-close">&times;</a>
+                        <img src="images/UI.jpg" alt="User Interface">
+                      </div>
+                    </div>
+                    <!-- Repeat for other project illustrations -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-section">
+            <h3>Code Screenshots</h3>
+            <p>Excerpts of key code implementations.</p>
+            <div class="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <a href="#lightbox14">
+                    <img src="images/robot_motion.jpg" alt="Robot motion">
+                  </a>
+                  <div id="lightbox14" class="lightbox">
+                    <a href="#" class="lightbox-close">&times;</a>
+                    <img src="images/robot_motion.jpg" alt="Robot motion">
+                  </div>
+                </div>
+                <div class="component">
+                  <a href="#lightbox15">
+                    <img src="images/ultrasonic_sensor.jpg" alt="Ultrasonic sensor">
+                  </a>
+                  <p>Ultrasonic Sensor</p>
+                  <div id="lightbox15" class="lightbox">
+                    <a href="#" class="lightbox-close">&times;</a>
+                    <img src="images/ultrasonic_sensor.jpg" alt="Ultrasonic sensor">
+                  </div>
+                </div>
+                <div class="component">
+                  <a href="#lightbox16">
+                    <img src="images/raspberry_pi_camera.jpg" alt="Rasbperry Pi">
+                  </a>
+                  <p>Raspberry Pi Camera</p>
+                  <div id="lightbox16" class="lightbox">
+                    <a href="#" class="lightbox-close">&times;</a>
+                    <img src="images/raspberry_pi_camera.jpg" alt="Rasbperry Pi">
+                  </div>
+                </div>
+                <div class="component">
+                  <a href="#lightbox17">
+                    <img src="images/app_code.jpg" alt="App code">
+                  </a>
+                  <p>App Code</p>
+                  <div id="lightbox17" class="lightbox">
+                    <a href="#" class="lightbox-close">&times;</a>
+                    <img src="images/app_code.jpg" alt="App code">
+                  </div>
+                </div>
+                <!-- Repeat for other code screenshots -->
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-controls">
+          <button class="carousel-control prev" onclick="prevSection(this.parentNode.previousElementSibling)">&#10094;</button>
+          <button class="carousel-control next" onclick="nextSection(this.parentNode.previousElementSibling)">&#10095;</button>
+        </div>
+      </div>
+      <nav aria-label="Page navigation example">
+        <ul class="pagination">
+          <li class="page-item"><a class="page-link" href="project4.html">Previous</a></li>
+          <li class="page-item active"><a class="page-link" href="projects.html">1</a></li> 
+          <li class="page-item"><a class="page-link" href="project2.html">2</a></li>
+          <li class="page-item"><a class="page-link" href="project3.html">3</a></li>
+          <li class="page-item"><a class="page-link" href="project4.html">4</a></li>
+          <li class="page-item"><a class="page-link" href="project2.html">Next</a></li> 
+        </ul>
+      </nav>
+    </section>
+
+    <footer>
+      <p>&copy; 2024 El Hadj Malick Ndoye</p>
+    </footer>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

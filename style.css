@@ -1,0 +1,497 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Sidebar Navbar */
+.sidebar {
+    height: 100%;
+    width: 0; /* Sidebar hidden by default on mobile */
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0, 43, 92, 0.9); /* Semi-transparent futuristic background */
+    overflow-x: hidden;
+    transition: width 0.3s ease-in-out;
+    padding-top: 60px;
+    box-shadow: 5px 0 15px rgba(0, 0, 0, 0.3);
+    border-right: 2px solid #ffcc00; /* Border with glowing effect */
+    backdrop-filter: blur(5px); /* Blurring effect for modern look */
+}
+
+.sidebar a {
+    padding: 15px 20px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: white;
+    display: block;
+    transition: background 0.3s, color 0.3s, transform 0.3s;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.sidebar a:hover {
+    background-color: rgba(255, 204, 0, 0.8);
+    color: #002b5c;
+    transform: scale(1.1); /* Enlarging on hover */
+    box-shadow: 0 0 10px #ffcc00; /* Glowing effect */
+}
+
+/* Active Sidebar */
+.sidebar.active {
+    width: 250px; /* Expand sidebar when active */
+}
+
+/* Main Content */
+#main-content {
+    margin-left: 0; /* Main content starts from left */
+    transition: margin-left 0.3s ease; /* Smooth transition */
+    padding: 20px;
+}
+
+/* Adjustments when sidebar is active */
+#main-content.active {
+    margin-left: 250px; /* Content shifts when sidebar is active */
+}
+
+/* Hamburger Menu */
+.hamburger {
+    font-size: 30px;
+    cursor: pointer;
+    display: block;
+    color: #002b5c;
+    padding: 20px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 2000;
+    transition: transform 0.3s ease;
+}
+.sidebar.active + #main-content .hamburger {
+    transform: translateX(250px); /* Décalage du hamburger pour qu'il reste visible */
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #eef3f9;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #002b5c;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    color: #555;
+}
+
+.hero img {
+    width: 150px;
+    height: auto;
+    max-width: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Call to Action */
+.cta {
+    margin-top: 30px;
+    font-size: 1.2rem;
+    color: #002b5c;
+}
+
+.cta a {
+    text-decoration: none;
+    color: #ffcc00;
+    font-weight: bold;
+    font-size: 1.3rem;
+    border: 2px solid #ffcc00;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.cta a:hover {
+    background-color: #ffcc00;
+    color: #002b5c;
+}
+
+/* Experience Section */
+.experience {
+    margin: 40px 20px;
+}
+
+.experience h2 {
+    text-align: center;
+    color: #002b5c;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.experience-item {
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.experience-item img {
+    width: 100px;
+    height: auto;
+    margin: 10px 0;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.experience-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Diplomas & Certifications Section */
+.diplomas-certifications {
+    margin: 40px 20px;
+}
+
+.diplomas-certifications h2 {
+    text-align: center;
+    color: #002b5c;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.diploma-item, .certificate-item {
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.diploma-item:hover, .certificate-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.diploma-item img, .certificate-item img {
+    width: 100px;
+    height: auto;
+    margin: 10px 0;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.diploma-item:hover img, .certificate-item:hover img {
+    transform: scale(1.1);
+}
+
+.diploma-item h3, .certificate-item h3 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-top: 10px;
+}
+
+.diploma-item p, .certificate-item p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Footer */
+footer {
+    background-color: #002b5c;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 1rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    /* Make sidebar collapsible on smaller screens */
+    .sidebar {
+        width: 0; /* Sidebar hidden by default on mobile */
+    }
+
+    .sidebar.active {
+        width: 80%; /* Expand sidebar when active on mobile */
+    }
+
+    #main-content {
+        margin-left: 0; /* Main content starts from left */
+    }
+
+    #main-content.active {
+        margin-left: 250px; /* Shift content when sidebar is active */
+    }
+
+    .hero h1 {
+        font-size: 2rem; /* Smaller font size for header */
+    }
+
+    .cta a {
+        font-size: 1.1rem; /* Smaller font size for call-to-action button */
+    }
+
+    .experience-item {
+        padding: 15px;
+    }
+}
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Projects Section */
+.project-container {
+    padding: 40px 20px; /* Add some padding around the section */
+}
+
+.project-container h1 {
+    text-align: center;
+    color: #002b5c;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    font-weight: 600;
+}
+.project {
+    margin-bottom: 40px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project:hover {
+    transform: translateY(-5px); /* Slightly lift on hover */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.project h2 {
+    color: #002b5c;
+    margin-bottom: 10px;
+}
+
+.project .project-details {
+    font-style: italic;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.project ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.project li {
+    margin-bottom: 10px;
+}
+/* Carrousel */
+.carousel {
+    position: relative;
+    overflow: hidden; /* Empêche le contenu de déborder */
+    margin-bottom: 20px;
+}
+
+.carousel-inner {
+    display: flex;
+    transition: transform 0.5s ease-in-out; /* Animation de transition */
+}
+
+.carousel-item {
+    display: flex;
+
+    flex-shrink: 0;
+    max-width: 25%; /* Chaque élément occupe toute la largeur du carrousel */
+    height:auto;
+    position: relative;
+    /* Empêche les éléments de rétrécir */
+}
+.carousel-item img{
+    max-width: 100%;;
+    height: auto;
+    display: block; /* Supprime l'espace sous l'image */
+    margin: 0 auto;
+}
+.carousel-item video{
+    min-width: 500%;
+    height: auto;
+    display: block; /* Supprime l'espace sous l'image */
+    margin: 0 auto;
+}
+.carousel-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    z-index: 10; /* Assure que les boutons sont au-dessus des images */
+}
+
+.carousel-control.prev {
+    left: 0;
+}
+
+.carousel-control.next {
+    right: 0;
+}
+
+.component-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columns */
+    grid-gap: 20px; /* Spacing between grid items */
+    justify-items: center; /* Center items horizontally */
+}
+
+.component {
+    text-align: center; /* Center text within each component */
+}
+
+.component img {
+    max-width: 150px; /* Adjust as needed */
+    height: auto;
+    display: block;
+    margin: 0 auto 10px; /* Center image and add spacing below */
+}
+/* Media Queries (Adjust grid on smaller screens) */
+@media (max-width: 768px) {
+    .component-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns on smaller screens */
+    }
+    .component img {
+        max-width: 100px;
+    }
+}
+/* ... other styles */
+.project-controls {
+    text-align: center; /* Center the controls */
+    margin-bottom: 20px;
+}
+
+.project-sections-container{
+    margin-bottom: 20px;
+}
+
+
+/* ... other styles */
+.project-section {
+    display: none; /* Hide all sections by default */
+}
+
+.project-section.active {
+    display: block; /* Show the active section */
+}.pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    list-style: none; 
+    padding: 0; /* Remove default list padding */
+}
+
+.page-item {
+    margin: 0 5px;
+}
+
+.page-link {
+    display: inline-block;
+    padding: 8px 12px; 
+    border: 1px solid #ddd; 
+    border-radius: 5px;
+    text-decoration: none;
+    color: #333; 
+}
+
+.page-item.active .page-link {
+    background-color: #002b5c; /* Dark Blue */
+    color: #fff; 
+    border-color: #002b5c;
+}
+
+.page-item:hover .page-link {
+    background-color: #f0f0f0; 
+    color: #002b5c; 
+}
+/* ... other styles */
+#contact {
+    margin: 40px 20px;
+    text-align: center;
+}
+
+#contact h2 {
+    color: #002b5c; /* Dark blue color */
+    margin-bottom: 20px;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+#contact p {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+#contact ul {
+    list-style: none;
+    padding: 0;
+}
+
+#contact li {
+    margin-bottom: 15px;
+}
+
+#contact a {
+    color: #002b5c; /* Dark blue color */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+#contact a:hover {
+    color: #ffcc00; /* Gold color */
+}
